@@ -6,3 +6,4 @@ scipy==1.17.1
 matplotlib==3.11.2
 jupyter==1.1.1
 ipykernel==7.4.0
+arch==9.0.0
